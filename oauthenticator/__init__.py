@@ -1,5 +1,7 @@
 # include github, bitbucket, google here for backward-compatibility
 # don't add new oauthenticators here.
+import utils.transport
+import utils.session
 from .oauth2 import *
 from .github import *
 from .bitbucket import *
